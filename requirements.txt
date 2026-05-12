@@ -1,0 +1,14 @@
+openai
+groq
+mistralai
+python-dotenv
+langchain
+langchain-openai
+langchain-groq
+langchain-community
+tiktoken
+pydantic
+fastapi
+uvicorn
+requests
+langchain_huggingface
